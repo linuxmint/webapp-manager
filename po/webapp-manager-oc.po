@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2025-07-25 15:09+0200\n"
-"PO-Revision-Date: 2025-08-09 09:02+0000\n"
+"PO-Revision-Date: 2026-11-28 18:41+0000\n"
 "Last-Translator: Quentin PAGÈS <Unknown>\n"
 "Language-Team: Occitan (post 1500) <oc@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:01+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: usr/lib/webapp-manager/common.py:111 usr/lib/webapp-manager/common.py:271
 #: usr/lib/webapp-manager/common.py:442
@@ -112,7 +112,7 @@ msgstr "Suprimir « %s »"
 #: usr/lib/webapp-manager/webapp-manager.py:292
 #, python-format
 msgid "Are you sure you want to delete '%s'?"
-msgstr "Volètz vertadièrament suprimir « %s » ?"
+msgstr "Volètz vertadièrament suprimir « %s » ?"
 
 #: usr/lib/webapp-manager/webapp-manager.py:293
 msgid "This Web App will be permanently lost."
@@ -135,7 +135,7 @@ msgstr "Causir una icòna"
 #: usr/share/webapp-manager/webapp-manager.ui.h:1
 #: usr/share/webapp-manager/shortcuts.ui.h:2
 msgid "Add"
-msgstr "Ajustar"
+msgstr "Apondre"
 
 #: usr/share/webapp-manager/webapp-manager.ui.h:2
 #: usr/share/webapp-manager/shortcuts.ui.h:4
@@ -178,7 +178,7 @@ msgstr "Anullar"
 
 #: usr/share/webapp-manager/webapp-manager.ui.h:11
 msgid "OK"
-msgstr "Validar"
+msgstr "D’acòrdi"
 
 #: usr/share/webapp-manager/webapp-manager.ui.h:12
 msgid "Find icons online"
