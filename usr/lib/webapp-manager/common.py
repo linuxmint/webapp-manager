@@ -541,7 +541,7 @@ def download_favicon(url):
     images = []
     url = normalize_url(url)
     (scheme, netloc, path, _, _, _) = urllib.parse.urlparse(url)
-    root_url = "%s://%s" % (scheme, netloc)
+    root_url = "%s://%s%s" % (scheme, netloc, path)
     api_url = "%s%s" % (netloc, path)
 
     # Check HTML and /favicon.ico
