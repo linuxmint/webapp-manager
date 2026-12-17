@@ -6,6 +6,7 @@ import locale
 import os
 import shutil
 import subprocess
+import tempfile
 import warnings
 
 #   2. Related third party imports.
@@ -315,8 +316,10 @@ class WebAppManagerWindow:
         custom_parameters = self.customparameters_entry.get_text()
         if "/tmp" in icon:
             # If the icon path is in /tmp, move it.
-            filename = "".join(filter(str.isalpha, name)) + ".png"
-            new_path = os.path.join(ICONS_DIR, filename)
+            # Use a unique file name, so we don't replace the icon of another web app with the same name.
+            prefix = "".join(filter(str.isalpha, name)) + "-"
+            fd, new_path = tempfile.mkstemp(prefix=prefix, suffix=".png", dir=ICONS_DIR)
+            os.close(fd)
             shutil.copyfile(icon, new_path)
             icon = new_path
         if self.edit_mode:
